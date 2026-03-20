@@ -1,0 +1,6 @@
+# Fichiers Terraform à ignorer
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
